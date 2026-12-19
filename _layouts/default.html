@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: site.title }} | SCP'財団</title>
+  <link rel="stylesheet" href="{{ '/assets/css/scp.css' | relative_url }}">
+</head>
+<body>
+  <header class="scp-header">
+    <div class="scp-header-inner">
+      <a href="{{ '/' | relative_url }}" class="scp-brand">
+        <span class="scp-logo">SCP'</span>
+        <span class="scp-titles">
+          <strong>SCP'財団</strong>
+          <small>確保、収容、保護 — サイト-81'δ アーカイブ</small>
+        </span>
+      </a>
+      <nav class="scp-nav">
+        <a href="{{ '/' | relative_url }}">一覧</a>
+        <a href="{{ '/scp-001-jp' | relative_url }}">SCP'-001-JP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="scp-main">
+    <article class="scp-doc">
+      {{ content }}
+    </article>
+  </main>
+
+  <footer class="scp-footer">
+    <p>本サイトは個人による非公式創作アーカイブ「SCP'（ダッシュ）シリーズ」です。</p>
+  </footer>
+</body>
+</html>
